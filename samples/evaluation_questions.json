@@ -1,0 +1,26 @@
+[
+  {
+    "question": "星环 X3 的屏幕和续航是多少？",
+    "expected_document": "01_智能手表总览.md"
+  },
+  {
+    "question": "X3 Pro 和普通 X3 有什么区别？",
+    "expected_document": "02_智能手表型号对比.md"
+  },
+  {
+    "question": "手表进水后还能免费保修吗？",
+    "expected_document": "03_售后与保修.md"
+  },
+  {
+    "question": "SoundPro S1 的主动降噪深度是多少？",
+    "expected_document": "04_降噪耳机参数.csv"
+  },
+  {
+    "question": "手表充满电大约需要多久？",
+    "expected_document": "05_充电与使用说明.md"
+  },
+  {
+    "question": "这款烧烤炉的最大温度是多少？",
+    "expected_document": null
+  }
+]

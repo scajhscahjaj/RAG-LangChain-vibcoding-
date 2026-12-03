@@ -1,0 +1,4 @@
+interface:
+  display_name: "单元测试"
+  short_description: "为现有代码创建并运行单元测试，生成易懂的测试报告"
+  default_prompt: "使用 $unit-test 为当前项目补充并运行关键单元测试，然后生成中文测试报告。"
